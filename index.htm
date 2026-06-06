@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique de vente en ligne</title>
+
+  <!-- Lien vers Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Lien vers le fichier CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- En-tête -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span>Notre Boutique de vente en ligne</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="index.htm">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Produits</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Section hero -->
+<section class="hero d-flex align-items-center justify-content-center text-center">
+  <div class="overlay"></div>
+  <div class="content text-white">
+    <h1 class="display-4 fw-bold">Explorez nos produits et faite vos commandes</h1>
+    <p class="lead">Nous vous proposons des meilleurs produits, nous avons des qualités supérieures chez nous</p>
+  </div>
+</section>
+
+  <!-- Section Produits -->
+  <section id="products" class="container my-5">
+    <h2 class="text-center mb-4">Nos meilleurs Produits</h2>
+    <div class="row">
+      <!-- Produit 1 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card product-card">
+          <img src="https://st.depositphotos.com/1000128/3686/i/450/depositphotos_36868937-stock-illustration-set-of-drink-cans.jpg">
+          <div class="card-body text-center">
+            <h5 class="card-title"><b>Boisons énergétique</b></h5>
+            <p class="card-text">Ces boissons  sont spécialement 
+              formulées pour augmenter l’énergie, la concentration et la vigilance mentale. 
+              Elles sont généralement consommées par les étudiants, les sportifs ou les 
+              personnes ayant besoin d’un regain d’énergie rapide.</p>
+            <a href="#" class="btn btn-primary">Acheter maintenant</a>
+          </div>
+        </div>
+      </div>
+      <!-- Produit 2 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card product-card">
+          <img src="https://media.istockphoto.com/id/1148258027/fr/photo/assortiment-de-bonbons-au-chocolat-fin-blanc-noir-et-chocolat-au-lait-fond-de-bonbons.jpg?s=612x612&w=0&k=20&c=0En3kHkFEKiQMRG74w8vEQOLuADx7m-pit0AIYo3Nk4=">
+          <div class="card-body text-center">
+            <h5 class="card-title"><b>Bonbons chocolats</b></h5>
+            <p class="card-text">Ces bonbons sont composées principalement de chocolat, 
+              souvent associées à divers fourrages savoureux. Appréciés par les petits 
+              comme les grands, ils sont synonymes de plaisir, de douceur et de moments 
+              de partage.</p>
+            <a href="#" class="btn btn-primary">Acheter maintenant</a>
+          </div>
+        </div>
+      </div>
+      <!-- Produit 3 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card product-card">
+          <img src="https://media.istockphoto.com/id/1464482556/fr/photo/portrait-dune-pile-de-biscuits-bruns-appel%C3%A9s-sp%C3%A9culoos-ou-sp%C3%A9cululaas-en-belgique-ou-aux.jpg?s=612x612&w=0&k=20&c=Jmb9j09TAF7Ktg_xFwVCtw0LVo8Q_ZTwYLn_cstuuXs=">
+          <div class="card-body text-center">
+            <h5 class="card-title"><b>Biscuits</b></h5>
+            <p class="card-text">Ces biscuits sont des produits de pâtisserie secs, croustillants 
+              ou moelleux, obtenus par cuisson d’une pâte à base de farine. Très appréciés dans 
+              le monde entier, ils constituent une collation idéale pour tous les âges, à tout 
+              moment de la journée.</p>
+            <a href="#" class="btn btn-primary">Acheter maintenant</a>
+          </div>
+        </div>
+      </div>
+      <!-- Produit 4 -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="card product-card">
+          <img src="https://images.ricardocuisine.com/services/articles/gateaux-populaires-20ans-mobile.jpg">
+          <div class="card-body text-center">
+            <h5 class="card-title"><b>Gâteaux populaires</b></h5>
+            <p class="card-text">Ces gâteaux sont des pâtisseries largement 
+              appréciées pour leur goût, leur texture et leur présence fréquente lors 
+              des fêtes, anniversaires et célébrations. Ils se distinguent par leur 
+              diversité de saveurs et leur capacité à satisfaire tous les goûts.</p>
+            <a href="#" class="btn btn-primary">Acheter maintenant</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section contact -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contactez-nous</h2>
+    <form class="shadow p-4 bg-white rounded">
+      <div class="mb-3">
+        <label for="name" class="form-label"><b>Nom</b></label>
+        <input type="text" class="form-control" id="name" placeholder="Saisissez votre Nom">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label"><b>Adresse électronique</b></b></label>
+        <input type="email" class="form-control" id="email" placeholder="Saisissez votre E-mail">
+      </div>
+      <div class="mb-3">
+        <label for="Produits" class="form-label"><b>Produits souhaités</b></label>
+        <input type="text" class="form-control" id="Produits" placeholder="Saisissez les produits que vous voulait commandés">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label"><b>Message</b></label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Votre message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+    </form>
+  </div>
+</section>
+
+  <!-- Pied de page -->
+<footer class="footer text-center">
+  <div class="container">
+    <p>&copy; 2026 Boutique de vente en ligne. Tous droits réservés.</p>
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-twitter"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+  </div>
+</footer>
+
+  <!-- Script Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

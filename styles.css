@@ -1,0 +1,201 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* En-tête */
+header h1 {
+  font-weight: bold;
+}
+
+.navbar {
+  background-color: #0d6efd;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #fff;
+}
+.nav-link {
+  color: #fff;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #ffc107;
+}
+
+
+.navbar-brand span {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+  }
+
+  .image {
+    width: 100%;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*Héro*/
+.hero {
+  position: relative;
+  height: 60vh;
+  background: url('https://media.istockphoto.com/id/1157106624/fr/photo/toutes-vos-n%C3%A9cessit%C3%A9s-stock%C3%A9es-en-un-seul-endroit.jpg?s=612x612&w=0&k=20&c=PzeYykAscF21ZfjgSlXduMvTTgZJ5ZKhvwreslpPLb0=') no-repeat center center;
+  background-size: cover;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(133, 104, 104, 0.5);
+}
+.hero .content {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.25rem;
+}
+.hero .btn {
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+/* Produits */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+  border-radius: 5px;
+}
+
+/* Uniformiser la hauteur des cards */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* chaque card prend toute la hauteur disponible */
+}
+
+/* Justifier le texte des paragraphes dans les cards */
+.product-card p {
+  text-align: justify;
+  line-height: 1.5;   /* améliore la lisibilité */
+  margin-bottom: 10px;
+}
+
+/* Le corps de la card occupe l’espace restant */
+.product-card .card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Images uniformes */
+.product-card img {
+  width: 100%;
+  height: 200px; /* hauteur fixe pour toutes les images */
+  object-fit: cover; /* recadre l’image sans déformation */
+  border-radius: 5px 5px 0 0;
+}
+
+/* Boutons */
+.btn-primary {
+  background-color: #007BFF;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Boutons plus étroits dans les cards */
+.product-card .btn {
+  font-size: 13px;       /* taille du texte */
+  padding: 6px 12px;     /* espace interne */
+  width: auto;           /* largeur ajustée au contenu */
+  display: inline-block; /* évite que le bouton prenne toute la largeur */
+  border-radius: 4px;    /* arrondit légèrement les coins */
+}
+
+/* Variante : largeur fixe */
+.product-card .btn {
+  width: 135px;          /* largeur fixe pour tous les boutons */
+  text-align: center;    /* centre le texte */
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+/* centrer uniquement le bouton */
+.product-card .btn {
+  display: block;      /* bouton devient un élément de type block */
+  margin: 0 auto;      /* centre horizontalement */
+  width: fit-content;  /* largeur adaptée au contenu */
+}
+
+/* Variante responsive : bouton plus large sur mobile */
+@media (max-width: 600px) {
+  .product-card .btn {
+    width: 100%;         /* sur petit écran, bouton prend toute la largeur */
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
+form {
+  border-radius: 10px;
+  padding:8px;
+  margin-top:5px;
+  border-collapse:collapse;
+
+}
+form .btn {
+  background-color: #0d6efd;
+  border: none;
+}
+form .btn:hover {
+  background-color: #084298;
+}
+
+/* Pied de page */
+.footer {
+  background-color: #0d6efd;
+  color: white;
+  padding: 3px 0;
+}
+
+.footer a {
+  color: #779ef3;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+footer {
+  font-size: 14px;
+}
